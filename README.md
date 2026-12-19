@@ -117,6 +117,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 
 ## 📊 Analytics Tools
 
+- [Dissonance.fi](https://dissonance.fi/?utm_source=dir&utm_medium=listing&utm_campaign=ianmcgregor) — Cross-venue prediction market intelligence that matches the same event across Kalshi, Polymarket, Limitless and other venues and flags where their prices disagree, checked after fees and order-book depth. Covers pair and bundle gaps, carry/settlement, relative value and catalyst context, with a free delayed Telegram feed and a Pro plan with real-time alerts and API access.
 - [Polymarket Analytics](https://polymarketanalytics.com/?utm_source=polymark.et) — Global analytics platform providing comprehensive data on Polymarket traders, markets, positions, and trades.
 - [Polysights](https://app.polysights.xyz/?utm_source=polymark.et) — AI-powered Polymarket analytics with 30+ custom metrics, news insights, alerts, and AI-driven summaries.
 - [Hashdive](https://www.hashdive.com/?utm_source=polymark.et) — A platform designed to provide advanced Polymarket and Kalshi analytics, with a special focus on Smart Scores.
